@@ -8,5 +8,8 @@ BBC micro bit is a small computer that unlocks a world of possibility for those 
 * The [micro:pixel edge](https://proto-pic.co.uk/product/micropixel-edge-rgb-led-add-on-board-for-bbc-microbit) - > a neopixel add on for the micro:bit
 * The exhi:bit board - > a development system board that breaks out all the pins of the micro:bit
 * The [phys:bit](https://proto-pic.co.uk/product/phys-bit-physics-classroom-add-on-for-the-bbc-micro-bit) - > a system to enable simple fundamentals of programming and electronics as well as specific topics within the ICT and Physics curricula, to be taught to students
+* The [simon:says](https://proto-pic.co.uk/product/simon-says-game-board-for-micro-bit) - > create your own Simon Says game by programming the micro:bit
+* The [bob:bit](https://proto-pic.co.uk/product/bob-bit-breakout-board-to-crocodile-clip-hoop-adaptor-for-bbc-micro-bit) - > easily connect up any standard 0.1" pitch breakout board with 5 or less pins to [crocodile clips](https://proto-pic.co.uk/product/small-alligator-clip-test-lead-set-of-12)
+
 
 
